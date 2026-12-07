@@ -1,6 +1,6 @@
 # All named packages on BendHub
 
-> Snapshot: **2026-11-30** · 251 unique named packages (1426 named records), 336 hash-only packages. Full registry: <https://hub.bend-lang.com>
+> Snapshot: **2026-12-07** · 255 unique named packages (1436 named records), 336 hash-only packages. Full registry: <https://hub.bend-lang.com>
 
 Latest version of each named package, A–Z. Click through to BendHub for file lists, older versions, and dependents.
 
@@ -145,7 +145,7 @@ Latest version of each named package, A–Z. Click through to BendHub for file l
 - [`bend-prot@0.1.0.0`](https://hub.bend-lang.com/n/bend-prot) [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`bend-quant-linalg@0.1.1.0`](https://hub.bend-lang.com/n/bend-quant-linalg) — Dense float32 linear algebra: Cholesky, triangular solves, Woodbury, thin Householder QR, least squares (OLS, WLS, constrained), cyclic Jacobi eigendecomposition, SPD powers, thin SVD, pseudoinverse, and Procrustes, with proved shape, transpose, symmetry, and triangular zero laws. Source: https://github.com/robinmarin/bend-quant/tree/main/linalg [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`bend-quant-portfolio@0.1.1.0`](https://hub.bend-lang.com/n/bend-quant-portfolio) — Factor risk decomposition, analytical and constrained/turnover-aware MVO (Woodbury-preconditioned ADMM), hedging, dynamic Kelly/Grossman-Zhou risk sizing, and ex-post performance attribution with 33 proved structural, validation, parallel-equivalence, and causality laws. Source: https://github.com/robinmarin/bend-quant/tree/main/portfolio [{'file': 'LICENSE', 'id': 'MIT'}]
-- [`bend-quant-risk@0.1.1.0`](https://hub.bend-lang.com/n/bend-quant-risk) — Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 41 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk [{'file': 'LICENSE', 'id': 'MIT'}]
+- [`bend-quant-risk@0.1.2.0`](https://hub.bend-lang.com/n/bend-quant-risk) — Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing, single-pass causal rolling fundamental & push-out hybrid models), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 51 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`bend-quant-signal@0.1.0.0`](https://hub.bend-lang.com/n/bend-quant-signal) — Cross-sectional signal evaluation: rank IC, IC, their summary and a Newey-West t over a T x N float32 panel, with proved alignment, causality and rank laws. Source: https://github.com/robinmarin/bend-quant/tree/main/signal [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`bend-raw-cells@0.1.0.0`](https://hub.bend-lang.com/n/bend-raw-cells) — bend-raw-cells: raw little-endian 32-bit cells between files and Bend arrays (Array<U32>), in place, as foreign effects.
 - [`bend-safetensors-reader@0.1.0.0`](https://hub.bend-lang.com/n/bend-safetensors-reader) — bend-safetensors-reader: read .safetensors files into Bend arrays: a checked header parser (with laws), tensor lookup by name, raw and F32 loads.
@@ -173,6 +173,9 @@ Latest version of each named package, A–Z. Click through to BendHub for file l
 - [`bendvy-ecs-core@0.1.0.7`](https://hub.bend-lang.com/n/bendvy-ecs-core) — Bendvy 0.1.0.6: typed ECS, events, schedules, inspection and persistence. [{'file': 'LICENSE', 'id': 'MIT OR Apache-2.0'}]
 - [`ber-core-store@0.1.2.0`](https://hub.bend-lang.com/n/ber-core-store) [{'file': 'LICENSE', 'id': 'BSD-3-Clause'}]
 - [`bolt@1.67.0.0`](https://hub.bend-lang.com/n/bolt) — bolt: a linter, checker and language server for Bend 2. [{'file': 'LICENSE', 'id': 'MIT'}]
+- [`cameron-lyons-bend-arrow@1.0.0.0`](https://hub.bend-lang.com/n/cameron-lyons-bend-arrow) [{'file': 'LICENSE', 'id': 'MIT'}]
+- [`cameron-lyons-typed-sql@1.0.0.0`](https://hub.bend-lang.com/n/cameron-lyons-typed-sql) — Package entry for publishing to BendHub: [{'file': 'LICENSE', 'id': 'MIT'}]
+- [`cameron-lyons-wirequill@1.0.0.0`](https://hub.bend-lang.com/n/cameron-lyons-wirequill) — Package entry for publishing the shared Wirequill runtime modules to BendHub. [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`cli@0.3.0.0`](https://hub.bend-lang.com/n/cli) — Purpose: the public IO shell: probes the host, runs Cli.eval, writes its [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`cswap-bend-cli@0.1.0.0`](https://hub.bend-lang.com/n/cswap-bend-cli) [{'file': 'LICENSE', 'id': 'GPL-3.0-or-later'}]
 - [`element-asn1@0.1.0.0`](https://hub.bend-lang.com/n/element-asn1) — DER reading (X.690): TLVs, OIDs, BIT STRINGs, UTCTime and GeneralizedTime. Apache-2.0. Source: https://github.com/jonasporto/element-bend-libs/tree/main/packages/element-asn1 [{'file': 'LICENSE', 'id': 'Apache-2.0'}]
@@ -220,6 +223,7 @@ Latest version of each named package, A–Z. Click through to BendHub for file l
 - [`gralha-xml-doc@0.1.0.1`](https://hub.bend-lang.com/n/gralha-xml-doc) — XML: tokens, element tree, entities, attributes and serialization. [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`hhefesto-bcrypt@1.0.0.0`](https://hub.bend-lang.com/n/hhefesto-bcrypt) — bend-bcrypt on the Bend hub: every module of it, so that an import of [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`hhefesto-bucket@1.0.0.0`](https://hub.bend-lang.com/n/hhefesto-bucket) — bend-bucket on the Bend hub: every module of it, so that an import of [{'file': 'LICENSE', 'id': 'MIT'}]
+- [`hhefesto-deck@1.0.0.0`](https://hub.bend-lang.com/n/hhefesto-deck) — bend-deck on the Bend hub: the package's entry. It imports every module, [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`hhefesto-entropy@1.0.0.0`](https://hub.bend-lang.com/n/hhefesto-entropy) [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`hhefesto-json@1.0.0.0`](https://hub.bend-lang.com/n/hhefesto-json) — bend-json on the Bend hub: every module of it, so that an import of [{'file': 'LICENSE', 'id': 'MIT'}]
 - [`hhefesto-markdown@1.0.0.0`](https://hub.bend-lang.com/n/hhefesto-markdown) — bend-md on the Bend hub: every module of it, so that an import of [{'file': 'LICENSE', 'id': 'MIT'}]
@@ -398,5 +402,5 @@ These have no name but carry descriptions worth knowing about. Import by content
 - [`0xff0c68fa4ce715b1f30ee5944192f0b7`](https://hub.bend-lang.com/0xff0c68fa4ce715b1f30ee5944192f0b7) — Definitional laws for Crc32's Base-only List<&2, U32> API.
 
 ---
-*Generated 2026-11-30 from the BendHub `packages.json` API. See the [README](README.md) for the curated overview.*
+*Generated 2026-12-07 from the BendHub `packages.json` API. See the [README](README.md) for the curated overview.*
 
